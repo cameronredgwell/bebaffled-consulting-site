@@ -60,11 +60,9 @@ export default function RootLayout({
                 href="/"
                 className="flex flex-col text-sm font-semibold leading-tight text-slate-900"
               >
-                <span className="text-base font-semibold">
-                  Cameron &apos;Redgie&apos; Redgwell
-                </span>
+                <span className="text-base font-semibold">{SITE.shortName}</span>
                 <span className="text-xs font-medium text-slate-500">
-                  Loyalty &amp; Hotel Experience Consultant
+                  {SITE.primaryPerson} · {SITE.tagline}
                 </span>
               </Link>
               <div className="flex flex-wrap items-center gap-3 md:justify-end">

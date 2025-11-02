@@ -1,8 +1,10 @@
 export const SITE = {
-  name: "Cameron 'Redgie' Redgwell — Loyalty & Hotel Experience Consultant",
-  shortName: "Cameron 'Redgie' Redgwell",
+  name: "BeBaffled Consulting — Cameron 'Redgie' Redgwell",
+  shortName: "BeBaffled Consulting",
+  primaryPerson: "Cameron 'Redgie' Redgwell",
+  tagline: "Loyalty & hotel experience consultant",
   description:
-    "Loyalty and hotel experience consultant helping hotels, airlines, and banks design loyalty guests feel — not just earn.",
+    "BeBaffled Consulting helps hotels, airlines, and banks design loyalty guests feel — not just earn. Led by Cameron 'Redgie' Redgwell.",
   url: "https://bebaffled.com",
   email: "hello@bebaffled.com",
 };
@@ -132,4 +134,5 @@ export const SOCIAL_LINKS = [
   { label: "LinkedIn", href: "https://www.linkedin.com/in/redgie-placeholder" },
   { label: "YouTube", href: "https://www.youtube.com/@redgie-placeholder" },
   { label: "Instagram", href: "https://www.instagram.com/redgie-placeholder" },
+  { label: "Facebook", href: "https://www.facebook.com/bebaffled-placeholder" },
 ];
