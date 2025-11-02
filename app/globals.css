@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    @apply bg-slate-50 text-slate-900 antialiased;
+    font-family: var(--font-geist-sans), ui-sans-serif, system-ui;
+  }
+
+  a {
+    @apply no-underline;
+  }
+}
